@@ -27,6 +27,12 @@
 - Fetch Data for Trailer Video
 - Update Store with Trailer Video and make it autoplay and auto
 - Tailwind Classes to make Container look awesome
+- Build Secondary Component
+- Build Movie List
+- Bulid Movie Card
+- TMDB Image CDN URL
+- Made the Browse page amazing with Tailwind css
+- usePopularMovies Custom hook
 
 # Features
 

@@ -11,3 +11,5 @@ export const API_OPTIONS = {
       "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI1ODE3MTA0YTEwZjI2MDFmOGY4YjM2ZTczOTQ0MTkyYiIsIm5iZiI6MTc5NTY5MjI2Mi4wNDgsInN1YiI6IjZiMDgxNmU2MTQ0ZjZlNjcwNDdlMWRmYyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.aqywjpIG8u_DEdfr0nDdhgCoWBeUhuRAhnmYANiUTyo",
   },
 };
+
+export const IMG_CDN_URL = "https://image.tmdb.org/t/p/w500/";
