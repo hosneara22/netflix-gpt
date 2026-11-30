@@ -13,7 +13,6 @@ const usePopularMovies = () => {
       API_OPTIONS,
     );
     const json = await data.json();
-    console.log("usePopularMovies", json.results);
     dispatch(addPopularMovies(json.results));
   };
 

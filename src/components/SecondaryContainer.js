@@ -3,8 +3,6 @@ import { useSelector } from "react-redux";
 
 const SecondaryContainer = () => {
   const movies = useSelector((store) => store.movies);
-  console.log("SecondaryContainer", movies);
-  console.log("SecondaryContainer - Popular Movies", movies.popularMovies);
   return (
     movies.nowPlayingMovies && (
       <div className="bg-black">

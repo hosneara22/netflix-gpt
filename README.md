@@ -33,6 +33,10 @@
 - TMDB Image CDN URL
 - Made the Browse page amazing with Tailwind css
 - usePopularMovies Custom hook
+- GPT Search Page
+- GPT Search Bar
+- (BONUS) Multi-Lang Feature in our App
+-
 
 # Features
 

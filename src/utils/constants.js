@@ -13,3 +13,12 @@ export const API_OPTIONS = {
 };
 
 export const IMG_CDN_URL = "https://image.tmdb.org/t/p/w500/";
+
+export const BG_URL =
+  "https://occ-0-6216-3662.1.nflxso.net/dnm/api/v6/x2x1Gn4QgTuVowyvC5vjsETMDK0/AAAABb2fbvPEtWS7p9HaKz--b-4JNgf-T8yjnHwR-HwS83Hk6m6IZh0XbhPbjAdnwfiGDDTX6KVKq1KJ4Wy2gEQd3hrkoMl9YE33HGdpZxv28WO8pT6Ar52OHPwBJw.webp?r=549";
+
+export const SUPPORTED_LAGUAGES = [
+  { identifier: "en", name: "English" },
+  { identifier: "hindi", name: "Hindi" },
+  { identifier: "spanish", name: "Spanish" },
+];
