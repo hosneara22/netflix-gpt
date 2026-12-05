@@ -36,7 +36,14 @@
 - GPT Search Page
 - GPT Search Bar
 - (BONUS) Multi-Lang Feature in our App
--
+- Get Open AI API Key
+- Gpt Search API Call
+- Fetch gptMoviesSuggestions from TMBD
+- create gptSlice added data
+- Resused Movie List component to make movie suggestion container
+- Memoization
+- Added .env file
+- Adding .env file to gitignore
 
 # Features
 
